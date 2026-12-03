@@ -1,5 +1,5 @@
 /* Baby Joe service worker — offline-first shell, cache-first assets. */
-const VERSION = "babyjoe-v5";
+const VERSION = "babyjoe-v6";
 const CORE = [
   "./",
   "./index.html",
